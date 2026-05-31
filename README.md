@@ -1,1 +1,0 @@
-# Genlayer-Builders-Guide-Turk-sh
